@@ -1,6 +1,7 @@
 ---
-title: Litbuy Spreadsheet Privacy Policy
-description: Privacy Policy for Litbuy Spreadsheet, an independent navigation site.
+title: "Privacy Policy | Litbuy Spreadsheet"
+description: "Privacy Policy for Litbuy Spreadsheet, an independent navigation site."
+aside: false
 ---
 # Privacy Policy
 
