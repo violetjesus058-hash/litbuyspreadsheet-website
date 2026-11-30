@@ -1,6 +1,6 @@
 ---
-title: "Litbuy Spreadsheet Website | Browse Litbuy by Brand"
-description: "A brand-first Litbuy directory: open filtered views for Nike, adidas, Jordan, Stone Island, Off-White, Moncler, Burberry and more, each with price and category shortcuts."
+title: "Litbuy Spreadsheet Website 2027: Streetwear & Designer Finds"
+description: "A brand-first Litbuy spreadsheet website for 2027: sportswear, outdoor, streetwear and designer-style shortcuts with price and category filters and a beginner shipping guide."
 aside: false
 head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Does this site sell anything?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Litbuy Spreadsheet Website is an independent navigation site. It does not sell products, handle orders or payments, or run shipping.\"}}, {\"@type\": \"Question\", \"name\": \"Do brand buttons mean the items are official?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Brand names are navigation labels only. We make no claim of authorization, authenticity or partnership with any brand or with Litbuy.\"}}, {\"@type\": \"Question\", \"name\": \"Does choosing Litbuy change which items appear?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The platform value only sets which platform the buying links on the destination use.\"}}, {\"@type\": \"Question\", \"name\": \"Why can prices differ from what I see later?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Prices, stock and link status change. The total also depends on shipping, taxes and fees that are not part of the item price.\"}}]}"]]
 ---

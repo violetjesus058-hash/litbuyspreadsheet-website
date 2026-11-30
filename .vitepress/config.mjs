@@ -1,8 +1,8 @@
 import { defineConfig } from 'vitepress'
 const hostname = 'https://litbuyspreadsheet-website.com'
 const siteName = "Litbuy Spreadsheet"
-const siteTitle = "Litbuy Spreadsheet Website | Browse Litbuy by Brand"
-const siteDescription = "A brand-first Litbuy directory: open filtered views for Nike, adidas, Jordan, Stone Island, Off-White, Moncler, Burberry and more, each with price and category shortcuts."
+const siteTitle = "Litbuy Spreadsheet Website 2027: Streetwear & Designer Finds"
+const siteDescription = "A brand-first Litbuy spreadsheet website for 2027: sportswear, outdoor, streetwear and designer-style shortcuts with price and category filters and a beginner shipping guide."
 
 // Canonical policy: root is "/", every other page has NO trailing slash
 // (matches cleanUrls output, sitemap entries and Cloudflare Pages serving).

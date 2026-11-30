@@ -1,7 +1,7 @@
 {
   "name": "litbuyspreadsheet-website",
   "version": "1.0.0",
-  "description": "A brand-first Litbuy directory: open filtered views for Nike, adidas, Jordan, Stone Island, Off-White, Moncler, Burberry and more, each with price and category shortcuts.",
+  "description": "A brand-first Litbuy spreadsheet website for 2027: sportswear, outdoor, streetwear and designer-style shortcuts with price and category filters and a beginner shipping guide.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",
