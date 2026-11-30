@@ -13,7 +13,7 @@ This Privacy Policy describes how **Litbuy Spreadsheet** ("we," "us," or "this s
 
 This website is not a seller and does not operate any shopping agent or shipping platform. We do not sell physical products, process orders or payments, inspect or store goods, arrange logistics, issue refunds or provide after-sales support. Names of brands, platforms and products are used only as navigation labels and belong to their respective owners. They do not imply authorization, authenticity, quality assurance or endorsement.
 
-This Policy covers this website only. External websites and apps have their own privacy policies.
+This Policy covers this website only. External websites and apps have their own privacy policies. This includes our community Discord server, which is run on Discord's platform: anything you post there is visible to other members and is governed by Discord's terms and privacy policy. Never post passwords, payment details or your full address in any public channel.
 
 ## 2. Information we may collect
 

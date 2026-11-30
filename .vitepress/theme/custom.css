@@ -71,6 +71,15 @@ details{border-bottom:1px solid var(--ln);padding:12px 0}summary{cursor:pointer;
 .gd details p{margin:0 0 12px}
 .gd-more a,.gd-links a{color:var(--g-ac);font-weight:700}.gd-links{display:flex;gap:16px;flex-wrap:wrap}
 .gd-disc{margin-top:30px}
+.gd-comm{max-width:1100px;margin:0 auto;padding:30px 20px;border-top:1px solid var(--g-ln)}
+.gd-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.gd-cards>div{border:1px solid var(--g-ln);background:var(--g-soft);border-radius:var(--g-r);padding:14px;display:flex;flex-direction:column;gap:6px}
+.gd-cards b{color:var(--g-ink)}.gd-cards span{font-size:.88rem;color:var(--g-mut);line-height:1.55}
+.gd-cta{margin:14px 0 6px!important}
+.gd a.gd-btn{display:inline-block;padding:11px 20px;border-radius:var(--g-r);background:var(--g-ac);color:#fff!important;font-weight:800;text-decoration:none!important}
+.gd-term a.gd-btn{color:#0d1117!important}
+.gd-page .gd-comm,.gd-page section.gd-comm{padding-left:0;padding-right:0}
+@media(max-width:700px){.gd-cards{grid-template-columns:1fr}}
 @media(max-width:860px){.gd ol.gd-steps{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.gd ol.gd-steps{grid-template-columns:1fr}}
 .gd-editorial{--g-hf:Georgia,"Times New Roman",serif;--g-r:14px}.gd-editorial h1{font-style:italic}
