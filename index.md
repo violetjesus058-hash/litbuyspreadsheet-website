@@ -7,7 +7,7 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 <div class="lb-page">
 <header class="lb-hero">
 <p class="lb-eyebrow">LITBUY · SPREADSHEET WEBSITE</p>
-<h1>Start with the <em>label</em>.<br/>Finish with the filter.</h1>
+<h1>Litbuy Spreadsheet Website: start with the <em>label</em>, finish with the filter</h1>
 <p class="lb-lead">A brand-first way into the Litbuy directory. Choose a name, then narrow by price or category, and the view opens already filtered.</p>
 <div class="lb-ticker" aria-hidden="true"><span>NIKE</span><span>ADIDAS</span><span>JORDAN</span><span>STONE ISLAND</span><span>OFF-WHITE</span><span>MONCLER</span><span>BURBERRY</span><span>PRADA</span></div>
 <div class="lb-cta"><a class="lb-btn" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=all&amp;utm_source=litbuy_web&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">All branded items ↗</a><a class="lb-btn ghost" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;utm_source=litbuy_web&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Everything on Litbuy ↗</a></div>
