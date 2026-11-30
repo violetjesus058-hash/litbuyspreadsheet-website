@@ -34,3 +34,43 @@ details{border-bottom:1px solid var(--ln);padding:12px 0}summary{cursor:pointer;
 .lb-disc{padding:18px 20px;background:var(--bg);color:var(--mut);font-size:.84rem;margin-top:10px}.lb-disc p{margin:0}
 .lb-foot{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;margin-top:26px;padding-top:16px;border-top:1px solid var(--ink);font-size:.84rem}
 .lb-foot nav{display:flex;gap:16px}
+
+.VPDoc:has(.gd-page) .container,.VPDoc:has(.gd-page) .content,.VPDoc:has(.gd-page) .content-container{max-width:none!important;padding-left:0!important;padding-right:0!important}
+.gd{--g-bg:var(--vp-c-bg);--g-soft:var(--vp-c-bg-soft);--g-ink:var(--vp-c-text-1);--g-mut:var(--vp-c-text-2);--g-ln:var(--vp-c-divider);--g-ac:var(--vp-c-brand-1);--g-r:8px;--g-hf:inherit;--g-up:none}
+.gd-page{max-width:980px;margin:0 auto;padding:36px 20px 40px;color:var(--g-ink);line-height:1.65}
+.gd h1,.gd h2,.gd h3{border:0;font-family:var(--g-hf);text-transform:var(--g-up);letter-spacing:-.01em;color:var(--g-ink)}
+.gd h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin:6px 0 12px;padding:0}
+.gd h2{font-size:1.55rem;margin:0 0 10px;padding:0;border-top:0}
+.gd h3{font-size:1.05rem;margin:22px 0 6px}
+.gd p,.gd li{font-size:.95rem}.gd p{color:var(--g-mut);max-width:780px;margin:8px 0}
+.gd p b,.gd li b{color:var(--g-ink)}
+.gd-kick{font-size:.74rem!important;letter-spacing:.16em;color:var(--g-ac)!important;font-weight:700;margin:0!important}
+.gd-hero p{font-size:1.02rem}
+.gd-toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.gd-toc a{padding:6px 12px;border:1px solid var(--g-ln);border-radius:999px;font-size:.82rem;text-decoration:none!important;color:var(--g-ink)!important;background:var(--g-soft)}
+.gd-toc a:hover{border-color:var(--g-ac);color:var(--g-ac)!important}
+.gd section{padding:30px 0 4px;margin-top:26px;border-top:1px solid var(--g-ln)}
+.gd-teaser{max-width:1100px;margin:0 auto;padding:30px 20px;border-top:1px solid var(--g-ln)}
+.gd ol.gd-steps,.gd ol.gd-steps li{list-style:none!important;padding:0}
+.gd ol.gd-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0!important;counter-reset:s}
+.gd ol.gd-steps li{counter-increment:s;margin:0!important;border:1px solid var(--g-ln);background:var(--g-soft);border-radius:var(--g-r);padding:14px;display:flex;flex-direction:column;gap:6px}
+.gd ol.gd-steps li::marker{content:none}
+.gd ol.gd-steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--g-ac);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+.gd ol.gd-steps li b{font-size:.98rem}.gd ol.gd-steps li span{font-size:.86rem;color:var(--g-mut);line-height:1.55}
+.gd-scroll{overflow-x:auto;border:1px solid var(--g-ln);border-radius:var(--g-r);margin:12px 0}
+.gd-table{border-collapse:collapse;width:100%!important;margin:0!important;display:table!important;font-size:.86rem}
+.gd-table th,.gd-table td{padding:9px 12px;border:0!important;border-bottom:1px solid var(--g-ln)!important;text-align:left;vertical-align:top;background:transparent!important}
+.gd-table thead th{background:var(--g-soft)!important;font-size:.76rem;letter-spacing:.04em;color:var(--g-mut)}
+.gd-table tbody th{font-weight:700;white-space:nowrap}.gd-table td{color:var(--g-mut)}
+.gd-table tr:last-child th,.gd-table tr:last-child td{border-bottom:0!important}
+.gd ul{padding-left:1.2rem;max-width:780px;color:var(--g-mut)}.gd ul li{margin:6px 0}
+.gd-small{font-size:.8rem!important}
+.gd ol.gd-plan{padding-left:1.3rem;max-width:780px;color:var(--g-mut)}.gd ol.gd-plan li{margin:7px 0}
+.gd details{border:1px solid var(--g-ln);border-radius:var(--g-r);margin:10px 0;padding:0 14px;max-width:800px;background:var(--g-soft)}
+.gd details summary{cursor:pointer;font-weight:700;padding:11px 0;font-size:.95rem}
+.gd details p{margin:0 0 12px}
+.gd-more a,.gd-links a{color:var(--g-ac);font-weight:700}.gd-links{display:flex;gap:16px;flex-wrap:wrap}
+.gd-disc{margin-top:30px}
+@media(max-width:860px){.gd ol.gd-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.gd ol.gd-steps{grid-template-columns:1fr}}
+.gd-editorial{--g-hf:Georgia,"Times New Roman",serif;--g-r:14px}.gd-editorial h1{font-style:italic}

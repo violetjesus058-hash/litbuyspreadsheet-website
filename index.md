@@ -51,5 +51,12 @@ head: [["script", {"type": "application/ld+json"}, "{\"@context\": \"https://sch
 </section>
 
 <section class="lb-disc"><p><b>Independent navigation site.</b> It does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. Links open a third-party directory with the Litbuy platform selected. Brand names and images belong to their owners.</p></section>
-<footer class="lb-foot"><strong>Litbuy Spreadsheet</strong><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;utm_source=litbuy_web&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
+<section class="gd-teaser gd gd-editorial" id="how-it-works">
+<h2>How a shopping agent works</h2>
+<p>Brands are the easy part. Here is what happens behind the click: a plain four-step guide to buying through an agent.</p>
+<ol class="gd-steps"><li><b>Paste the link</b><span>Copy the product link from the Chinese marketplace (for example Taobao, Weidian or 1688) into the agent and pick size and colour. The agent places the order for you.</span></li><li><b>It arrives at the warehouse</b><span>The seller ships inside China to the agent's warehouse. You pay the item price plus China domestic shipping first.</span></li><li><b>Check the QC photos</b><span>The warehouse takes photos of what arrived. Compare them with the listing and decide whether to keep, exchange or return, following that platform's rules.</span></li><li><b>Consolidate and ship abroad</b><span>Once everything has arrived you choose a shipping line, pay international shipping, and the items go out in one parcel.</span></li></ol>
+<p class="gd-more"><a href="/guide">Read the full beginner guide: shipping, customs, perks and FAQ →</a></p>
+</section>
+
+<footer class="lb-foot"><strong>Litbuy Spreadsheet</strong><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;utm_source=litbuy_web&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="/guide">Beginner Guide</a><a href="/privacy-policy">Privacy Policy</a></nav><span>© 2026</span></footer>
 </div>

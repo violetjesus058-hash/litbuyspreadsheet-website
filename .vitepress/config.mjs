@@ -53,6 +53,7 @@ export default defineConfig({
       { text: "Streetwear", link: "/#streetwear" },
       { text: "Fashion Houses", link: "/#houses" },
       { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=litbuy&utm_source=litbuy_web&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
+      { text: "Guide", link: "/guide" },
       { text: "Privacy", link: "/privacy-policy" }
     ],
     sidebar: false,
