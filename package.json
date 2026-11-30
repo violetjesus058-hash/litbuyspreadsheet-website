@@ -1,7 +1,7 @@
 {
-  "name": "oopbuy-spreadsheet-budget",
+  "name": "litbuyspreadsheet-website",
   "version": "1.0.0",
-  "description": "Oopbuy Spreadsheet budget data and navigation directory",
+  "description": "A brand-first Litbuy directory: open filtered views for Nike, adidas, Jordan, Stone Island, Off-White, Moncler, Burberry and more, each with price and category shortcuts.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",

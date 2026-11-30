@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://oopbuyspreadsheet-budget.com/sitemap.xml
+Sitemap: https://litbuyspreadsheet-website.com/sitemap.xml

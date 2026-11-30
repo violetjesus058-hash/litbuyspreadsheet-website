@@ -1,140 +1,54 @@
 ---
-title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Photos
+title: "Litbuy Spreadsheet Website | Browse Litbuy by Brand"
+description: "A brand-first Litbuy directory: open filtered views for Nike, adidas, Jordan, Stone Island, Off-White, Moncler, Burberry and more, each with price and category shortcuts."
+aside: false
 ---
+<div class="lb-page">
+<header class="lb-hero">
+<p class="lb-eyebrow">LITBUY · SPREADSHEET WEBSITE</p>
+<h1>Start with the <em>label</em>.<br/>Finish with the filter.</h1>
+<p class="lb-lead">A brand-first way into the Litbuy directory. Choose a name, then narrow by price or category, and the view opens already filtered.</p>
+<div class="lb-ticker" aria-hidden="true"><span>NIKE</span><span>ADIDAS</span><span>JORDAN</span><span>STONE ISLAND</span><span>OFF-WHITE</span><span>MONCLER</span><span>BURBERRY</span><span>PRADA</span></div>
+<div class="lb-cta"><a class="lb-btn" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=all">All branded items ↗</a><a class="lb-btn ghost" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy">Everything on Litbuy ↗</a></div>
+</header>
+<section class="lb-sec" id="sportswear"><div class="lb-sh"><span>01</span><div><h2>Sportswear &amp; Sneakers</h2><p>Court, track and trainer labels.</p></div></div><div class="lb-cards">
+<article class="lb-brand"><h3>Nike</h3><p>Sportswear, running and basketball</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=nike">Browse all Nike ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=nike">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=nike">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=nike">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=nike">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>adidas</h3><p>Three-stripe trainers and track</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=adidas">Browse all adidas ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=adidas">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=adidas">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=adidas">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=adidas">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Jordan</h3><p>Basketball heritage and sneakers</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=jordan">Browse all Jordan ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=jordan">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=jordan">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=jordan">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=jordan">Bags &amp; acc.</a></div></article>
+</div></section>
+<section class="lb-sec" id="outdoor"><div class="lb-sh"><span>02</span><div><h2>Outdoor &amp; Technical</h2><p>Outerwear and weather-ready layers.</p></div></div><div class="lb-cards">
+<article class="lb-brand"><h3>Stone Island</h3><p>Technical casual outerwear</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=stone-island">Browse all Stone Island ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=stone-island">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=stone-island">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=stone-island">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=stone-island">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Arc'teryx</h3><p>Mountain and shell jackets</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=Arc%27teryx">Browse all Arc'teryx ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=Arc%27teryx">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=Arc%27teryx">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=Arc%27teryx">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=Arc%27teryx">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Moncler</h3><p>Down jackets and winter layers</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=moncler">Browse all Moncler ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=moncler">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=moncler">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=moncler">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=moncler">Bags &amp; acc.</a></div></article>
+</div></section>
+<section class="lb-sec" id="streetwear"><div class="lb-sh"><span>03</span><div><h2>Streetwear</h2><p>Graphic-led and street-driven labels.</p></div></div><div class="lb-cards">
+<article class="lb-brand"><h3>Off-White</h3><p>Industrial-print streetwear</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=off-white">Browse all Off-White ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=off-white">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=off-white">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=off-white">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=off-white">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Eric Emanuel</h3><p>Mesh shorts and basics</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=eric-emanuel">Browse all Eric Emanuel ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=eric-emanuel">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=eric-emanuel">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=eric-emanuel">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=eric-emanuel">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Chrome Hearts</h3><p>Gothic-leaning accessories and apparel</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=chrome-hearts">Browse all Chrome Hearts ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=chrome-hearts">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=chrome-hearts">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=chrome-hearts">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=chrome-hearts">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>AMIRI</h3><p>Rock-inspired luxury streetwear</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=amiri">Browse all AMIRI ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=amiri">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=amiri">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=amiri">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=amiri">Bags &amp; acc.</a></div></article>
+</div></section>
+<section class="lb-sec" id="houses"><div class="lb-sh"><span>04</span><div><h2>Fashion Houses</h2><p>Established luxury names.</p></div></div><div class="lb-cards">
+<article class="lb-brand"><h3>Burberry</h3><p>Check prints and trench heritage</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=burberry">Browse all Burberry ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=burberry">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=burberry">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=burberry">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=burberry">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Gucci</h3><p>Italian fashion house</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=gucci">Browse all Gucci ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=gucci">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=gucci">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=gucci">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=gucci">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Prada</h3><p>Minimal Italian fashion</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=prada">Browse all Prada ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=prada">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=prada">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=prada">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=prada">Bags &amp; acc.</a></div></article>
+<article class="lb-brand"><h3>Louis Vuitton</h3><p>Monogram bags and accessories</p><div class="lb-row"><a class="lb-main" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;brand=louis-vuitton">Browse all Louis Vuitton ↗</a></div><div class="lb-sub"><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-50&amp;brand=louis-vuitton">Under $50</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies,jackets&amp;brand=louis-vuitton">Hoodies &amp; jackets</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers&amp;brand=louis-vuitton">Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags,accessories&amp;brand=louis-vuitton">Bags &amp; acc.</a></div></article>
+</div></section>
 
-<div class="oopbuy-page">
-<div class="sticky-offer" role="note">
-<span>🎁 New User Bonus: Claim your 20% Shipping Discount + $500 Coupon Bundle before ordering</span>
-<a class="text-button" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Claim Now &amp; Browse Store →</a>
-</div>
-<section class="reference-hero">
-<p class="hero-count">OOPBUY SPREADSHEET · BUDGET FINDER</p>
-<h1>Oopbuy Budget Spreadsheet (2026 Updated)</h1>
-<p class="hero-subtitle">Over 2,500+ hand-picked budget finds with real warehouse QC photos &amp; live USD prices. Every link is tested, verified for value-for-money, and updated weekly to remove dead links.</p>
-<div class="status-row" aria-label="Directory status">
-<span class="status-chip"><i aria-hidden="true"></i> Live directory</span>
-<span class="status-chip">↗ Direct external links</span>
-<span class="status-chip">USD pricing · QC photos</span>
-</div>
-<div class="hero-actions">
-<a class="hero-action primary-action" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy">Sign Up &amp; Unlock Shipping Coupons →</a>
-<a class="hero-action secondary-action" href="#how-to-order">⚡ How to Order · 30s</a>
-</div>
+<section class="lb-sec lb-plain" id="notfound">
+<div class="lb-sh"><span>05</span><div><h2>Can't see your brand?</h2><p>Brand views only list items that carry that brand label.</p></div></div>
+<ul class="lb-list"><li>Try the category routes instead: <a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=hoodies">Hoodies</a>, <a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=sneakers">Sneakers</a>, <a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=jackets">Jackets</a>, <a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=bags">Bags</a>, <a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;category=watches">Watches</a>.</li>
+<li>Many good items are unlabelled, so a budget view such as <a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=under-20">under $20</a> or <a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy&amp;price=20-30">$20–30</a> can surface pieces a brand view will not.</li>
+<li>Brand matching ignores case and treats hyphens as spaces. A name with an apostrophe, such as Arc'teryx, must keep the apostrophe in the link.</li></ul>
 </section>
 
-<section id="quick-finder" class="finder-panel" aria-label="Search and quick actions">
-<div class="finder-heading">
-<p class="section-label">QUICK FINDER</p>
-<h2>Choose a clear shortcut</h2>
-</div>
-<div class="filter-row" aria-label="Budget shortcuts">
-<span class="filter-caption">Budget</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=all">All Prices</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-10">Under $10</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-20">Under $20</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-25">Under $25</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-30">Under $30</a>
-</div>
-<div class="filter-row" aria-label="Seasonal shortcuts">
-<span class="filter-caption">Season</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies&season=winter">Winter Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets&season=winter">Winter Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=tees&season=summer">Summer Tees</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&season=summer">Summer Sneakers</a>
-</div>
-<div class="filter-row" aria-label="Category shortcuts">
-<span class="filter-caption">Category</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&price=under-20">Budget Sneakers</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies">Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets">Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=bags">Bags</a>
-</div>
+<section class="lb-sec lb-plain" id="faq">
+<div class="lb-sh"><span>06</span><div><h2>Good to know</h2></div></div>
+<details><summary>Does this site sell anything?</summary><p>No. Litbuy Spreadsheet Website is an independent navigation site. It does not sell products, handle orders or payments, or run shipping.</p></details>
+<details><summary>Do brand buttons mean the items are official?</summary><p>No. Brand names are navigation labels only. We make no claim of authorization, authenticity or partnership with any brand or with Litbuy.</p></details>
+<details><summary>Does choosing Litbuy change which items appear?</summary><p>No. The platform value only sets which platform the buying links on the destination use.</p></details>
+<details><summary>Why can prices differ from what I see later?</summary><p>Prices, stock and link status change. The total also depends on shipping, taxes and fees that are not part of the item price.</p></details>
 </section>
 
-<section class="button-section">
-<p class="section-label">CATEGORY DIRECTORY</p>
-<h2>Browse Oopbuy finds by budget and category</h2>
-<p class="section-intro">Start with a price range or category to open the matching external view. Prices, availability, and product records can change at the destination.</p>
-<div class="category-list">
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10"><span>01</span><strong>Under $10</strong><small>Lowest-budget finds</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20"><span>02</span><strong>Under $20</strong><small>Everyday value picks</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20"><span>03</span><strong>👟 Budget Sneakers</strong><small>Under $20 footwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies"><span>04</span><strong>👕 Hoodies &amp; Sweaters</strong><small>Open hoodie data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees,shorts&amp;season=summer"><span>05</span><strong>👕 Tees &amp; Shorts</strong><small>Summer casualwear data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets&amp;season=winter"><span>06</span><strong>🧥 Winter Jackets</strong><small>Cold-weather outerwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;category=bags&amp;platform=oopbuy"><span>07</span><strong>🎒 Bags &amp; Accessories</strong><small>Open bags and accessories</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy"><span>08</span><strong>All Finds</strong><small>Open the complete data view</small><b>↗</b></a>
-</div>
-</section>
-
-<section class="content-section">
-<p class="section-label">BRAND DIRECTORY</p>
-<h2>Open a brand-filtered view</h2>
-<p class="section-intro">These buttons open external data views. Brand names are navigation labels only and do not imply authorization, authenticity, or endorsement.</p>
-<div class="brand-list">
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=nike">Nike</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=adidas">adidas</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=jordan">Jordan</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=amiri">AMIRI</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=burberry">Burberry</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=gucci">Gucci</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=prada">Prada</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=moncler">Moncler</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=stone-island">Stone Island</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=off-white">Off-White</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=louis-vuitton">Louis Vuitton</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=chrome-hearts">Chrome Hearts</a>
-</div>
-</section>
-
-<section id="how-to-order" class="content-section steps-section">
-<p class="section-label">HOW TO USE</p>
-<h2>How to order in three checks</h2>
-<div class="steps-list">
-<div class="step-item"><span>01</span><div><h3>Open a directory link</h3><p>Select a category, budget shortcut, or brand button to open the external data view.</p></div></div>
-<div class="step-item"><span>02</span><div><h3>Review the current record</h3><p>Check the destination page for the current link, size information, price, availability, and any available QC material.</p></div></div>
-<div class="step-item"><span>03</span><div><h3>Confirm before checkout</h3><p>Sign in and complete purchasing only on the linked third-party destination. Confirm shipping, fees, and policies there.</p></div></div>
-</div>
-<a class="wide-cta" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Open Oopbuy Data View ↗</a>
-</section>
-
-<section class="empty-state content-section">
-<p class="section-label">NO MATCH?</p>
-<h2>No exact match found?</h2>
-<p>No exact matches are shown here for a search term. Try a broader keyword, open Trending or All Finds, and verify the current external records.</p>
-<div class="empty-actions"><a class="text-button" href="#quick-finder">Reset filters</a><a class="text-button" href="https://discord.com/">Request an item ↗</a></div>
-</section>
-
-<section class="content-section guide-section">
-<p class="section-label">BUDGET BUYING GUIDE</p>
-<h2>How to shop smarter with an Oopbuy budget spreadsheet</h2>
-<p>Finding a low product price is only one part of a budget order. This guide helps you compare current records, check available QC material, choose a sensible size, and estimate the delivered cost before you commit.</p>
-<h3>Why use an Oopbuy budget spreadsheet?</h3>
-<p>This independent directory is designed to reduce the friction of searching across Weidian, Taobao, 1688, and similar marketplaces. Category shortcuts, USD price labels, and available warehouse QC photos can help you reach a current external record faster. Always confirm the latest price, link status, measurements, and shipping terms on the destination page.</p>
-<h3>Five steps for a lower-cost order</h3>
-<ol>
-<li><strong>Claim the new-user offer.</strong> Open the destination through the CTA above and review the current account and shipping promotions before ordering.</li>
-<li><strong>Check QC photos.</strong> Review available warehouse images and look at stitching, materials, labels, color, and visible defects rather than relying only on a thumbnail.</li>
-<li><strong>Measure before choosing a size.</strong> Compare the product page's chest, length, shoulder, waist, or insole measurements with a garment or shoe that already fits you.</li>
-<li><strong>Reduce avoidable shipping volume.</strong> Where the destination offers it, consider removing shoe boxes, using vacuum packaging for suitable garments, or requesting a parcel rehearsal so the estimated freight is clearer.</li>
-<li><strong>Compare delivery options.</strong> Select a route that fits your destination, delivery time, tax treatment, and tracking needs. Confirm the final shipping charge, duties, and carrier terms before payment.</li>
-</ol>
-<h3>Frequently asked questions</h3>
-<p><strong>How often are the links reviewed?</strong><br />The directory is intended to be reviewed weekly so inactive links can be removed and useful budget categories can be refreshed. External price, stock, image, and shipping information can change at any time.</p>
-<p><strong>Does a low item price equal a low final cost?</strong><br />Not necessarily. International shipping, packaging, taxes, exchange rates, service fees, and minimum charges can change the delivered total. Compare the complete estimate rather than the item price alone.</p>
-<p><strong>Does this site sell the listed products?</strong><br />No. Oopbuy Spreadsheet Budget is an independent discovery and navigation resource. It does not process orders, payments, warehouse inspections, shipping, refunds, or after-sales support.</p>
-</section>
-
-<section class="content-section transparency-section">
-<p class="section-label">TRANSPARENCY</p>
-<h2>Independent directory disclaimer</h2>
-<p>Oopbuy Spreadsheet Budget is an independent data and navigation tool. It does not sell physical products, process payments, handle orders, operate warehouses, arrange shipping, or provide refunds or after-sales support. Links lead to third-party destinations. Prices, availability, images, sizing, shipping charges, taxes, and policies may change; verify current details on the destination page before making a decision.</p>
-<p>Brand names and product images, where shown by external destinations, belong to their respective owners. This site does not claim official authorization, authenticity, quality assurance, or a purchasing guarantee. Commercial or affiliate links, if used, must be disclosed and marked with <code>rel="sponsored"</code>.</p>
-</section>
-
-<section class="oopbuy-note">
-<img src="/favicon.png" alt="Oopbuy Spreadsheet Budget logo" />
-<p>Oopbuy Spreadsheet Budget is an independent directory. External data belongs to its respective destination pages.</p>
-</section>
-<footer class="site-footer" aria-label="Oopbuy Spreadsheet Budget footer"><div class="footer-primary"><div class="footer-brand"><strong>Oopbuy Spreadsheet Budget</strong><p>Budget discovery routes for affordable categories, seasonal filters, and QC references.</p><a class="footer-cta" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">Browse Oopbuy Finds →</a></div><div class="footer-column"><h2>Budget filters</h2><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10" rel="nofollow">Under $10</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20" rel="nofollow">Under $20</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20" rel="nofollow">Budget Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;season=winter" rel="nofollow">Winter Hoodies</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees&amp;season=summer" rel="nofollow">Summer Tees</a></div><div class="footer-column"><h2>Browse &amp; help</h2><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">All Finds</a><a href="#featured-brands">Brands</a><a href="#how-to-order">Order checks</a><a href="/privacy-policy/">Privacy Policy</a></div></div><div class="footer-brands"><h2>Oopbuy Spreadsheet brand routes</h2><div><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=nike" rel="nofollow">Nike</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=adidas" rel="nofollow">adidas</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=jordan" rel="nofollow">Jordan</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=moncler" rel="nofollow">Moncler</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=off-white" rel="nofollow">Off-White</a></div></div><div class="footer-disclaimer"><p><strong>Independent discovery resource.</strong> Oopbuy Spreadsheet Budget does not sell goods or process payments, orders, warehouse inspections, shipping, refunds, or after-sales support.</p><p><strong>Check the full cost.</strong> Item prices, QC availability, shipping, taxes, fees, and policies can change on the external destination.</p></div><div class="footer-bottom"><span>© 2026 Oopbuy Spreadsheet Budget</span><a href="/privacy-policy/">Privacy &amp; data choices</a></div></footer>
+<section class="lb-disc"><p><b>Independent navigation site.</b> It does not sell products and does not process payments, orders, warehouse inspection, shipping, refunds or after-sales support. Links open a third-party directory with the Litbuy platform selected. Brand names and images belong to their owners.</p></section>
+<footer class="lb-foot"><strong>Litbuy Spreadsheet</strong><nav><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=litbuy">All Finds</a><a href="/privacy-policy/">Privacy Policy</a></nav><span>© 2026</span></footer>
 </div>
